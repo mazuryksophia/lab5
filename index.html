@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ЛР №5 — Шрифти для Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="container bar">
+            <h1 class="logo">Web Typography</h1>
+
+            <nav class="nav">
+                <a href="#about">Про сторінку</a>
+                <a href="#local">Локальний шрифт</a>
+                <a href="#google">Google Fonts</a>
+                <a href="#icons">Іконки</a>
+                <a href="#contacts">Контакти</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="about">
+        <div class="container hero-grid">
+            <div>
+                <h2 class="hero-title">Шрифти, які роблять сайт читабельним і стильним</h2>
+                <p class="hero-text">
+                    Шрифт впливає на сприйняття інформації так само, як колір і композиція. На цій сторінці використано
+                    нестандартний локальний шрифт для заголовків та навігації, Google-шрифт для основного тексту, а
+                    також
+                    іконковий шрифт для візуальних акцентів.
+                </p>
+
+                <div class="hero-points">
+                    <div class="point"><i class="las la-font"></i> Локальний шрифт для акцентів</div>
+                    <div class="point"><i class="las la-align-left"></i> Читабельний текст для абзаців</div>
+                    <div class="point"><i class="las la-icons"></i> Іконки, що масштабуються без втрати якості</div>
+                </div>
+
+                <div class="hero-actions">
+                    <a class="btn" href="#local">Переглянути приклади</a>
+                    <a class="btn btn-ghost" href="#icons">Іконки</a>
+                </div>
+            </div>
+
+            <div class="preview">
+                <p class="preview-label">Typography demo</p>
+                <p class="preview-title">Заголовок локальним шрифтом</p>
+                <p class="preview-text">
+                    Це приклад абзацу Google-шрифтом. Він нейтральний, підходить для української мови і добре читається
+                    на різних екранах.
+                </p>
+                <p class="preview-small">Малий текст для підписів, приміток і вторинної інформації.</p>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <section class="section" id="local">
+            <h2 class="section-title">Локальний шрифт (нестандартний)</h2>
+            <p class="muted">
+                Локальний шрифт використано у заголовках і навігації — це допомагає зробити акценти та створити стиль.
+            </p>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3 class="card-title">Алфавіт і цифри</h3>
+                    <p class="sample-local">Аа Бб Вв Гг Ґґ Дд Ее Єє Жж Зз Ии Іі Її Йй</p>
+                    <p class="sample-local">Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ</p>
+                    <p class="sample-local">0 1 2 3 4 5 6 7 8 9</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Приклад заголовків</h3>
+                    <p class="local-h1">Великий заголовок</p>
+                    <p class="local-h2">Середній заголовок</p>
+                    <p class="local-h3">Малий заголовок</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="google">
+            <h2 class="section-title">Google-шрифт для тексту</h2>
+            <p class="muted">
+                Основний текст оформлено Google-шрифтом, щоб він був читабельним для довгих абзаців і підтримував
+                кирилицю.
+            </p>
+
+            <div class="card">
+                <h3 class="card-title">Приклад текстового блоку</h3>
+                <p>
+                    Типографіка — це не лише вибір гарнітури. Вона включає розміри, інтервали, контраст, довжину рядка
+                    та
+                    загальну ієрархію тексту. Добре налаштована типографіка робить сторінку охайною і зрозумілою.
+                </p>
+
+                <ul class="list">
+                    <li>Комфортний розмір основного тексту: 16–18px</li>
+                    <li>Міжрядковий інтервал: 1.5–1.7</li>
+                    <li>Запасні шрифти на випадок помилок завантаження</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section" id="icons">
+            <h2 class="section-title">Іконковий шрифт</h2>
+            <p class="muted">
+                Іконки додають візуальні підказки та структурують контент. Їх легко змінювати через CSS (розмір, колір,
+                ефекти).
+            </p>
+
+            <div class="icons">
+                <article class="icon-card">
+                    <i class="las la-palette"></i>
+                    <h3>Дизайн</h3>
+                    <p>Іконки підсилюють тематику та роблять блоки зрозумілішими.</p>
+                </article>
+
+                <article class="icon-card">
+                    <i class="las la-bolt"></i>
+                    <h3>Швидкість</h3>
+                    <p>Шрифти й іконки часто кешуються та швидко завантажуються.</p>
+                </article>
+
+                <article class="icon-card">
+                    <i class="las la-mobile"></i>
+                    <h3>Адаптивність</h3>
+                    <p>Векторні іконки виглядають чітко на будь-якому екрані.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="contacts">
+            <h2 class="section-title">Контакти</h2>
+            <div class="card">
+                <p><i class="las la-user"></i> Виконала: Софія Мазурик</p>
+                <p><i class="las la-university"></i> Група: ПП-21з</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container foot">
+            <p>ЛР №5 “Шрифти для Web”</p>
+            <p class="muted">2025</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
